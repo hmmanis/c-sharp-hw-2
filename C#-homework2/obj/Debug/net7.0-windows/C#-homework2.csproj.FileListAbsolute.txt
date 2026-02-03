@@ -1,0 +1,17 @@
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\bin\Debug\net7.0-windows\C#-homework2.exe
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\bin\Debug\net7.0-windows\C#-homework2.deps.json
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\bin\Debug\net7.0-windows\C#-homework2.runtimeconfig.json
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\bin\Debug\net7.0-windows\C#-homework2.dll
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\bin\Debug\net7.0-windows\C#-homework2.pdb
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.csproj.GenerateResource.cache
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.AssemblyInfoInputs.cache
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.AssemblyInfo.cs
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.csproj.CoreCompileInputs.cache
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.sourcelink.json
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.dll
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\refint\C#-homework2.dll
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.pdb
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C#-homework2.genruntimeconfig.cache
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\ref\C#-homework2.dll
+C:\Users\Heath\C#\c-sharp-hw-2\C#-homework2\obj\Debug\net7.0-windows\C__homework2.frmInvoiceTotal.resources
